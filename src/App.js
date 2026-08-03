@@ -5,4 +5,4 @@ export default function App() {
       <p>Running Webpack + Babel successfully. No Next.js or Vite.</p>
     </div>
   );
-}
+};
