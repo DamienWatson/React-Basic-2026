@@ -1,0 +1,15 @@
+// Button.module.scss
+$primary-color: #135;
+
+.primaryButton {
+  padding: 10px 20px;
+  background-color: $primary-color;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  
+  &:hover {
+    background-color: #357;
+    cursor: pointer;
+  };
+};
