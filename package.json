@@ -31,6 +31,7 @@
     "sass-loader": "^17.0.0",
     "style-loader": "^4.0.0",
     "typescript": "^7.0.2",
+    "typescript-plugin-css-modules": "^5.2.0",
     "webpack": "^5.109.2",
     "webpack-cli": "^7.2.2",
     "webpack-dev-server": "^6.0.0"
