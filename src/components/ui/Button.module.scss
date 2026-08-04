@@ -1,15 +1,17 @@
-// Button.module.scss
-$primary-color: #135;
+@use '../../styles/colour';
+@use '../../styles/spacing';
 
-.primaryButton {
-  padding: 10px 20px;
-  background-color: $primary-color;
-  color: white;
-  border: none;
-  border-radius: 8px;
+.button {
+  padding: spacing.$ms spacing.$s;
+  line-height: 1;
+  color: colour.$secondary;
+  font-weight: 800;
+  border: 2px solid colour.$secondary;
+  border-radius: 100px;
+  background-color: colour.$background;
   
   &:hover {
-    background-color: #357;
+    background-color: colour.$background;
     cursor: pointer;
   };
 };

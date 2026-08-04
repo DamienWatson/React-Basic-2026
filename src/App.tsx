@@ -1,5 +1,5 @@
-import DefaultLayout from './components/layout/default-layout.jsx';
-import Button from './components/ui/Button.jsx';
+import DefaultLayout from './components/layout/default-layout.tsx';
+import Button from './components/ui/Button.tsx';
 
 export default function App() {
   return (

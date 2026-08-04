@@ -1,3 +1,5 @@
+@use '../../styles/spacing';
+
 .row {
   display: flex;
   flex-direction: column;
@@ -6,5 +8,5 @@
 
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1240px;
 }
