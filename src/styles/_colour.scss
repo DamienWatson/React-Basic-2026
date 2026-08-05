@@ -1,8 +1,33 @@
-$primary:     #135;
-$secondary:   #357;
-$heading:     #272727;
-$body:        #5e5e5e;
-$borders:     #e1e1e1;
-$background:  #fff;
-$notes:       #767676;
-$lightning:   #fc0;
+$ocean_50:           #F1F7FF;
+$ocean_100:          #C0E0FF;
+$ocean_200:          #ACE;
+$ocean_300:          #8AC;
+$ocean_400:          #68A;
+$ocean_500:          #579;
+$ocean_600:          #357;
+$ocean_700:          #248;
+$ocean_800:          #135;
+$ocean_900:          #024;
+
+$stone-50:           #f7f7f7;
+$stone-200:          #eee;
+$stone-300:          #ccc;
+$stone-400:          #aaa;
+$stone-500:          #999;
+$stone-600:          #777;
+$stone-700:          #555;
+$stone-800:          #333;
+$stone-900:          #222;
+
+$primary:              $ocean_800;
+$secondary:            $ocean_600;
+$heading:            #272727;
+$body:               #5e5e5e;
+$borders:            #e1e1e1;
+$background:           $ocean_50;
+$notes:              #767676;
+$lightning:          #fc0;
+
+$nav:                  $ocean_50;
+$nav_bg:               $ocean_800;
+$nav_hover:            $ocean_600;

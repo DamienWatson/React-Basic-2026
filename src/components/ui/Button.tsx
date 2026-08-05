@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import classes from './Button.module.scss';
+import * as classes from './Button.module.scss';
 
 type ButtonProps = {
   children: ReactNode,
