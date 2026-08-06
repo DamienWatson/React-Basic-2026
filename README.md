@@ -1,5 +1,5 @@
 # React Build 2026
-This build is a Vanilla build, running Webpack, Babel, TypeScript & SASS Modules.
+This build is a Vanilla build, running Webpack, Babel, TypeScript & SASS Modules. 
 
 ## File Structures (src)
 ```
