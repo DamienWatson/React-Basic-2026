@@ -1,5 +1,6 @@
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
+const { tanstackRouter } = require('@tanstack/router-plugin/webpack');
 
 module.exports = {
   entry: './src/index.tsx',
@@ -38,11 +39,15 @@ module.exports = {
     ],
   },
   resolve: {
-    extensions: ['.js', '.jsx'],
+    extensions: ['.ts', '.tsx', '.js', '.jsx', '...'],
   },
   plugins: [
     new HtmlWebpackPlugin({
       template: './public/index.html',
+    }),
+    tanstackRouter({
+      target: 'react',
+      autoCodeSplitting: true,
     }),
   ],
   devServer: {

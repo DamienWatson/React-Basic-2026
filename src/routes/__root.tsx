@@ -1,6 +1,5 @@
-import { createRootRoute, Link, Outlet } from '@tanstack/react-router'
-import Header from '../components/layout/header.tsx'
-// import { TanStackRouterDevtools } from '@tanstack/router-devtools'
+import { createRootRoute, Outlet } from '@tanstack/react-router';
+import Header from '../components/layout/header.tsx';
 
 export const Route = createRootRoute({
   component: () => (
@@ -10,7 +9,6 @@ export const Route = createRootRoute({
       <main>
         <Outlet />
       </main>
-      {/* <TanStackRouterDevtools /> */}
     </>
   ),
-})
+});
